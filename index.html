@@ -156,25 +156,25 @@
     <div class="step-head"><span class="num">4</span><h2>フォルダの中身を見る</h2></div>
     <p>フォルダを開くと、こんな感じです。</p>
     <img src="images/1797051132-cRj6ergkHl8wFuIZK1VDtzPo.png" alt="フォルダの中身" loading="lazy">
-    <p>中のフォルダも開くと、全部でこうなっています。<span class="up">オレンジの字</span>が、あとでChatGPTに入れるファイルです。</p>
+    <p>中のフォルダも開くと、全部でこうなっています。<span class="up">オレンジの字</span>が、あとでChatGPTで使うファイルです。</p>
     <div class="tree">
       <ul>
-        <li class="no">① agents（フォルダ）
-          <ul><li class="up">④ openai.yaml</li></ul>
+        <li class="no">agents（フォルダ）：今回は使いません
+          <ul><li class="no">openai.yaml</li></ul>
         </li>
-        <li class="no">② references（フォルダ）
+        <li class="no">references（フォルダ）
           <ul>
-            <li class="up">⑤ first-use.md</li>
-            <li class="up">⑥ japanese-lettering.md</li>
-            <li class="up">⑦ lettering.md</li>
-            <li class="up">⑧ production-log.md</li>
-            <li class="up">⑨ research.md</li>
+            <li class="up">② first-use.md</li>
+            <li class="up">③ japanese-lettering.md</li>
+            <li class="up">④ lettering.md</li>
+            <li class="up">⑤ production-log.md</li>
+            <li class="up">⑥ research.md</li>
           </ul>
         </li>
-        <li class="up">③ SKILL.md</li>
+        <li class="up">① SKILL.md</li>
       </ul>
     </div>
-    <div class="tip"><span class="hand">ポイント：</span>ChatGPTにアップロードするのは、<strong>③〜⑨の7つ</strong>です。フォルダ（①②）ごとではなく、中のファイルを入れます。</div>
+    <div class="tip"><span class="hand">ポイント：</span><strong>① SKILL.md</strong>は、中身をプロジェクトの「指示」に貼ります（手順7）。<br><strong>②〜⑥の5つ</strong>は、ファイルとしてアップロードします（手順8）。フォルダごとではなく、中のファイルを入れます。</div>
     <button class="done-btn" type="button">できた</button>
   </section>
 
@@ -203,9 +203,12 @@
     <img src="images/1797051623-S1J73kmHgBornWfqZdtO5Dy2.png" alt="プロジェクト名の横の「…」" loading="lazy">
     <p>開いた選択肢から<strong>「プロジェクト設定」</strong>をクリックします👇️</p>
     <img src="images/1797051747-Uej03B8y6tCia7VF1Qo5wDI4.png" alt="「プロジェクト設定」を選ぶ" loading="lazy">
-    <p><strong>「指示」</strong>の欄に、次の文を入れます。ボタンでコピーして、貼り付けてください。</p>
-    <div class="copybox" id="shiji">KITAcore Poster制作では、添付されたKITAcore Poster 配布版 v1.3を唯一の標準仕様とする。</div>
-    <button class="copy-btn" type="button" id="copyBtn">指示の文をコピーする</button>
+    <p><strong>「指示」</strong>の欄には、手順4の<strong>① SKILL.mdの中身</strong>をそのまま貼ります。</p>
+    <ol class="howto">
+      <li>SKILL.mdを右クリックして、<strong>「プログラムから開く」→「メモ帳」</strong>で開きます。</li>
+      <li>メモ帳の中を全部選んで（<strong>Ctrl＋A</strong>）、コピーします（<strong>Ctrl＋C</strong>）。</li>
+      <li>「指示」の欄をクリックして、貼り付けます（<strong>Ctrl＋V</strong>）。</li>
+    </ol>
     <p>そのほかの欄は、このままで大丈夫です。</p>
     <ul class="settings">
       <li>メモリ：<strong>デフォルト</strong></li>
@@ -222,17 +225,15 @@
     <img src="images/1797051897-42tr1xFqHdNQURPg06vbZVOf.png" alt="「プロジェクトホーム」を選ぶ" loading="lazy">
     <p>「チャット」と「ソース」が選べるので、<strong>「ソース」</strong>をクリック。<br>そのあと、下の<strong>「＋ ソースを追加」</strong>をクリックします👇️</p>
     <img src="images/1797052098-Htr0omVJhB9Q1nplXSLPxszY.png" alt="ソースを追加する画面" loading="lazy">
-    <p>手順4の<strong>③〜⑨の7つのファイル</strong>を、次々アップロードします。1つずつでも、まとめてでもOKです。</p>
+    <p>手順4の<strong>②〜⑥の5つのファイル</strong>（referencesフォルダの中）を、次々アップロードします。1つずつでも、まとめてでもOKです。</p>
     <img src="images/1797052079-w0YFPTm1rVZzkt4vdpjMDely.png" alt="ファイルをアップロードしたところ" loading="lazy">
-    <p class="count">入れたファイルに印をつけていけます：<span id="fileCount">0 / 7</span></p>
+    <p class="count">入れたファイルに印をつけていけます：<span id="fileCount">0 / 5</span></p>
     <div class="chips" id="fileChips">
-      <label class="chip"><input type="checkbox">③ SKILL.md</label>
-      <label class="chip"><input type="checkbox">④ openai.yaml</label>
-      <label class="chip"><input type="checkbox">⑤ first-use.md</label>
-      <label class="chip"><input type="checkbox">⑥ japanese-lettering.md</label>
-      <label class="chip"><input type="checkbox">⑦ lettering.md</label>
-      <label class="chip"><input type="checkbox">⑧ production-log.md</label>
-      <label class="chip"><input type="checkbox">⑨ research.md</label>
+      <label class="chip"><input type="checkbox">② first-use.md</label>
+      <label class="chip"><input type="checkbox">③ japanese-lettering.md</label>
+      <label class="chip"><input type="checkbox">④ lettering.md</label>
+      <label class="chip"><input type="checkbox">⑤ production-log.md</label>
+      <label class="chip"><input type="checkbox">⑥ research.md</label>
     </div>
     <button class="done-btn" type="button">できた</button>
   </section>
@@ -310,20 +311,11 @@
   });
   update();
 
-  // 指示の文をコピー
-  document.getElementById('copyBtn').addEventListener('click', async e => {
-    const text = document.getElementById('shiji').textContent;
-    try { await navigator.clipboard.writeText(text); }
-    catch { const r = document.createRange(); r.selectNodeContents(document.getElementById('shiji')); getSelection().removeAllRanges(); getSelection().addRange(r); document.execCommand('copy'); }
-    e.target.textContent = 'コピーしました！';
-    setTimeout(() => e.target.textContent = '指示の文をコピーする', 2000);
-  });
-
   // アップロードしたファイルの印
   const boxes = [...document.querySelectorAll('#fileChips input')];
   boxes.forEach(b => b.addEventListener('change', () => {
     b.parentElement.classList.toggle('on', b.checked);
-    document.getElementById('fileCount').textContent = boxes.filter(x => x.checked).length + ' / 7';
+    document.getElementById('fileCount').textContent = boxes.filter(x => x.checked).length + ' / ' + boxes.length;
   }));
 </script>
 </body>
