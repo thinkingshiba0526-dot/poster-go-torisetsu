@@ -174,7 +174,7 @@
         <li class="up">① SKILL.md</li>
       </ul>
     </div>
-    <div class="tip"><span class="hand">ポイント：</span><strong>① SKILL.md</strong>は、中身をプロジェクトの「指示」に貼ります（手順7）。<br><strong>②〜⑥の5つ</strong>は、ファイルとしてアップロードします（手順8）。フォルダごとではなく、中のファイルを入れます。</div>
+    <div class="tip"><span class="hand">ポイント：</span><strong>① SKILL.md</strong>は、中身をプロジェクトの「指示」に貼ります（手順7）。<br><strong>②〜⑥の5つ</strong>は、ファイルとしてアップロードします（手順8）。フォルダごとではなく、中のファイルを入れます。<br>agentsフォルダの中の<strong>openai.yaml</strong>は、Codexでスキルの名前や説明を表示するためのファイルです。プロジェクトでは使わないので、入れなくて大丈夫です。</div>
     <button class="done-btn" type="button">できた</button>
   </section>
 
@@ -205,7 +205,8 @@
     <img src="images/1797051747-Uej03B8y6tCia7VF1Qo5wDI4.png" alt="「プロジェクト設定」を選ぶ" loading="lazy">
     <p><strong>「指示」</strong>の欄には、手順4の<strong>① SKILL.mdの中身</strong>をそのまま貼ります。</p>
     <ol class="howto">
-      <li>SKILL.mdを右クリックして、<strong>「プログラムから開く」→「メモ帳」</strong>で開きます。</li>
+      <li>SKILL.mdを右クリックして、<strong>「メモ帳で編集」</strong>をクリックします（出ないときは「プログラムから開く」→「メモ帳」）。<img src="images/skill-migiclick.png" alt="SKILL.mdを右クリックしたメニュー" loading="lazy"></li>
+      <li>「非信頼のソースから…」という確認が出たら、<strong>「構文ビューで開く」</strong>をクリックします。<img src="images/memocho-kakunin.png" alt="「非信頼のソースからファイルを開きますか？」の確認" loading="lazy"></li>
       <li>メモ帳の中を全部選んで（<strong>Ctrl＋A</strong>）、コピーします（<strong>Ctrl＋C</strong>）。</li>
       <li>「指示」の欄をクリックして、貼り付けます（<strong>Ctrl＋V</strong>）。</li>
     </ol>
@@ -214,7 +215,7 @@
       <li>メモリ：<strong>デフォルト</strong></li>
       <li>ライブラリへのアクセス：<strong>有効</strong></li>
     </ul>
-    <img src="images/1797051788-bAnP3U0xDaG49ugtzyRTX6jw.png" alt="プロジェクト設定の画面" loading="lazy">
+    <img src="images/shiji-kara.png" alt="プロジェクト設定の画面（貼る前の「指示」の欄）" loading="lazy">
     <button class="done-btn" type="button">できた</button>
   </section>
 
@@ -226,7 +227,7 @@
     <p>「チャット」と「ソース」が選べるので、<strong>「ソース」</strong>をクリック。<br>そのあと、下の<strong>「＋ ソースを追加」</strong>をクリックします👇️</p>
     <img src="images/1797052098-Htr0omVJhB9Q1nplXSLPxszY.png" alt="ソースを追加する画面" loading="lazy">
     <p>手順4の<strong>②〜⑥の5つのファイル</strong>（referencesフォルダの中）を、次々アップロードします。1つずつでも、まとめてでもOKです。</p>
-    <img src="images/1797052079-w0YFPTm1rVZzkt4vdpjMDely.png" alt="ファイルをアップロードしたところ" loading="lazy">
+    <img src="images/source-5files.png" alt="5つのファイルをアップロードしたところ" loading="lazy">
     <p class="count">入れたファイルに印をつけていけます：<span id="fileCount">0 / 5</span></p>
     <div class="chips" id="fileChips">
       <label class="chip"><input type="checkbox">② first-use.md</label>
